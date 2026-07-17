@@ -1,10 +1,22 @@
-# Pi Config
+# 🛠️ arsyadal's pi-config
 
-Personal global [pi](https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent) configuration.
+My personal, global config for the [Pi coding agent](https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent). Built to keep context clean, agent speed high, and tokens low across macOS, Linux, and Windows.
 
-This configuration is optimized for cross-platform workflows (macOS, Windows, and Linux) utilizing custom local skills and custom models via 9Router.
+## 🧠 My Stack & Settings
 
-## Setup
+- **Default Provider:** `claude-bridge`
+- **Default Model:** `claude-fable-5` (Thinking level: `medium`)
+- **Local Routing:** Custom models routed through **9Router** (at `http://localhost:20128/v1`) featuring `Claude 4.7`, `Sonnet 5`, `Haiku 4.5`, and `GPT-5.5`.
+
+### Installed Skills & Core Pack
+I keep a set of local skills and extensions mapped to make agent workflows fast:
+- **Optimization:** `ponytail` (prevents over-engineering), `caveman` (token-efficient chat), `cavecrew` (subagent delegation), `caveman-stats`.
+- **Browser Automation:** `browser-act` & `agent-browser` (for web interaction and visual verification).
+- **Workflows:** `superpowers` (structured planning/brainstorming), `context7` (MCP context retrieval).
+
+*Packages managed via `settings.json` include:* `@dreki-gg/pi-context7`, `pi-web-access`, `@raquezha/antigravity`, `@zaganjade/pi-usage`, `@firstpick/pi-extension-git-footer-status`, and `@juanibiapina/pi-plan`.
+
+## ⚡ Quick Start
 
 ### macOS & Linux
 ```bash
@@ -20,59 +32,9 @@ cd ~/Documents/pi-config
 .\setup.ps1
 ```
 
-> **Note:** Add your API credentials to `~/.pi/agent/auth.json` on each platform after setting up.
+> **Note:** Drop API keys and custom auth details into `~/.pi/agent/auth.json` on each platform after running the setup script.
 
-## Defaults
-
-| Setting | Value |
-|---|---|
-| Default provider | `claude-bridge` |
-| Default model | `claude-fable-5` |
-| Default thinking level | `medium` |
-
-Custom provider definitions live in `models.json`:
-- **9Router** - Local integration pointing to `http://localhost:20128/v1` featuring `Claude 4.7`, `Sonnet 5`, `Haiku 4.5`, and `GPT-5.5`.
-
-## Skills and Extensions
-
-### Skills
-
-| Skill | Description / When to Load |
-|---|---|
-| `browser-act` | Browser automation CLI for AI agents |
-| `agent-browser` | Agent-specific browser interactions |
-| `brandkit` | Management of assets and styling guidelines |
-| `cavecrew` | Subagent delegation helper |
-| `caveman` | Ultra-compressed conversation mode |
-| `caveman-commit` | Ultra-compressed commit generator |
-| `caveman-compress` | Memory file compression workflow |
-| `caveman-help` | Quick-reference card for caveman commands |
-| `caveman-review` | Terse code review feedback |
-| `caveman-stats` | Token utilization statistics |
-| `find-skills` | Local skill search utility |
-| `frontend-design` | Production-grade UI generation assistant |
-
-### Extensions
-
-- `context7` - MCP integration for context retrieval
-- `superset-hooks.ts` - Local lifecycle hooks for customizing agent behaviors
-
-
-## Installed Packages (Managed in `settings.json`)
-
-- `npm:@dreki-gg/pi-context7`
-- `npm:pi-web-access`
-- `git:github.com/DietrichGebert/ponytail`
-- `npm:pi-claude-bridge`
-- `npm:@raquezha/antigravity`
-- `npm:@zaganjade/pi-usage`
-- `npm:@firstpick/pi-extension-git-footer-status`
-- `npm:@juanibiapina/pi-plan`
-- `https://github.com/obra/superpowers`
-- `https://github.com/mattpocock/skills`
-
-## Update
-
+## 🔄 Updating
 ```bash
 cd ~/Documents/pi-config
 git pull
