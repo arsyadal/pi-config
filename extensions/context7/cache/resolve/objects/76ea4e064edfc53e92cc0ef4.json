@@ -1,0 +1,84 @@
+{
+  "kind": "resolve",
+  "cacheKey": "astro::astro minimal project files package.json tsconfig src/pages/index.astro",
+  "objectKey": "76ea4e064edfc53e92cc0ef4",
+  "libraryName": "astro",
+  "normalizedLibraryName": "astro",
+  "query": "Astro minimal project files package.json tsconfig src/pages/index.astro",
+  "createdAt": "2026-07-16T06:13:31.029Z",
+  "expiresAt": "2026-07-23T06:13:31.029Z",
+  "results": [
+    {
+      "id": "/withastro/astro",
+      "title": "Astro",
+      "description": "Astro is a website build tool for the modern web, offering a powerful developer experience and lightweight output.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-14T01:07:17.080Z",
+      "state": "finalized",
+      "totalTokens": 48435,
+      "totalSnippets": 791,
+      "stars": 52632,
+      "trustScore": 8.5,
+      "benchmarkScore": 67.25,
+      "versions": [
+        "astro_6.3.1"
+      ]
+    },
+    {
+      "id": "/websites/astro_build_en",
+      "title": "Astro",
+      "description": "Astro is a modern web framework for building fast, content-focused websites with islands architecture, supporting multiple UI frameworks and server rendering.",
+      "branch": "main",
+      "lastUpdateDate": "2026-06-23T03:45:02.687Z",
+      "state": "finalized",
+      "totalTokens": 517296,
+      "totalSnippets": 6554,
+      "stars": -1,
+      "trustScore": 10,
+      "benchmarkScore": 84.05,
+      "versions": []
+    },
+    {
+      "id": "/withastro/docs",
+      "title": "Astro",
+      "description": "Astro is an all-in-one web framework for building fast, content-focused websites, designed to help everyone succeed in building sites.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-15T16:36:45.921Z",
+      "state": "finalized",
+      "totalTokens": 529391,
+      "totalSnippets": 6804,
+      "stars": 1457,
+      "trustScore": 8.5,
+      "benchmarkScore": 83.2,
+      "versions": []
+    },
+    {
+      "id": "/websites/astro_build",
+      "title": "Astro",
+      "description": "Astro is a modern web framework for building fast, content-driven websites. It minimizes client-side JavaScript, supports various UI frameworks, and features a server-first API design for optimal performance.",
+      "branch": "main",
+      "lastUpdateDate": "2026-06-08T18:04:41.313Z",
+      "state": "finalized",
+      "totalTokens": 198,
+      "totalSnippets": 6,
+      "stars": -1,
+      "trustScore": 10,
+      "benchmarkScore": 73.22,
+      "versions": []
+    },
+    {
+      "id": "/llmstxt/astro_build_llms-full_txt",
+      "title": "Astro",
+      "description": "Astro is a web framework for building fast, content-driven websites with a server-first architecture, offering UI-agnostic support and zero JavaScript by default.",
+      "branch": "_llmstxt_",
+      "lastUpdateDate": "2026-03-25T21:41:08.924Z",
+      "state": "finalized",
+      "totalTokens": 750828,
+      "totalSnippets": 3140,
+      "stars": -1,
+      "trustScore": 10,
+      "benchmarkScore": 84.91,
+      "versions": []
+    }
+  ]
+}

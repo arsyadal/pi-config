@@ -1,0 +1,89 @@
+{
+  "kind": "resolve",
+  "cacheKey": "vite::vite react typescript minimal project package.json index.html src/main.tsx vite.config.ts",
+  "objectKey": "9f5bb6f9cef7d5768d325113",
+  "libraryName": "vite",
+  "normalizedLibraryName": "vite",
+  "query": "Vite React TypeScript minimal project package.json index.html src/main.tsx vite.config.ts",
+  "createdAt": "2026-07-16T06:13:44.460Z",
+  "expiresAt": "2026-07-23T06:13:44.460Z",
+  "results": [
+    {
+      "id": "/vitejs/vite",
+      "title": "Vite",
+      "description": "Vite is a next-generation frontend tooling that provides instant server start, lightning-fast HMR, and optimized builds for web development.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-15T20:56:17.201Z",
+      "state": "finalized",
+      "totalTokens": 127790,
+      "totalSnippets": 1463,
+      "stars": 72596,
+      "trustScore": 8.3,
+      "benchmarkScore": 82.02,
+      "versions": [
+        "v7.0.0",
+        "v5.4.21",
+        "v8.0.0",
+        "v7.3.1",
+        "v8.0.7",
+        "v8.0.10"
+      ]
+    },
+    {
+      "id": "/websites/v6_vite_dev",
+      "title": "Vite",
+      "description": "Vite is a blazing fast frontend build tool that leverages native ES modules and provides instant server start, lightning-fast HMR, and optimized production builds.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-01T20:53:57.131Z",
+      "state": "finalized",
+      "totalTokens": 83846,
+      "totalSnippets": 826,
+      "stars": -1,
+      "trustScore": 9.9,
+      "benchmarkScore": 86.22,
+      "versions": []
+    },
+    {
+      "id": "/websites/vite_dev",
+      "title": "Vite",
+      "description": "Vite is a blazing fast frontend build tool that redefines developer experience with instant server start, lightning-fast HMR, and an optimized build process for modern web applications.",
+      "branch": "main",
+      "lastUpdateDate": "2026-06-12T11:55:13.742Z",
+      "state": "finalized",
+      "totalTokens": 91828,
+      "totalSnippets": 1163,
+      "stars": -1,
+      "trustScore": 9.9,
+      "benchmarkScore": 82.71,
+      "versions": []
+    },
+    {
+      "id": "/websites/v7_vite_dev",
+      "title": "Vite",
+      "description": "Vite is a blazing fast frontend build tool that provides instant server start, lightning fast HMR, and optimized production builds for modern web applications.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-06T11:39:53.718Z",
+      "state": "finalized",
+      "totalTokens": 86953,
+      "totalSnippets": 1041,
+      "stars": -1,
+      "trustScore": 9.9,
+      "benchmarkScore": 77.7,
+      "versions": []
+    },
+    {
+      "id": "/websites/vite_dev_guide",
+      "title": "Vite",
+      "description": "Vite is a fast and lean build tool that provides an enhanced development server with Hot Module Replacement (HMR) and bundles code with Rollup for optimized production assets for modern web projects.",
+      "branch": "main",
+      "lastUpdateDate": "2026-05-25T11:42:46.762Z",
+      "state": "finalized",
+      "totalTokens": 59203,
+      "totalSnippets": 761,
+      "stars": -1,
+      "trustScore": 9.9,
+      "benchmarkScore": 71.25,
+      "versions": []
+    }
+  ]
+}

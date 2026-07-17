@@ -1,0 +1,112 @@
+[
+  {
+    "kind": "resolve",
+    "cacheKey": "next-auth::auth.js next.js app router v5 configuration",
+    "objectKey": "d0b8835fa3bae7b6319eb207",
+    "libraryName": "next-auth",
+    "normalizedLibraryName": "next-auth",
+    "query": "Auth.js Next.js App Router v5 configuration",
+    "createdAt": "2026-07-16T07:21:48.592Z",
+    "expiresAt": "2026-07-23T07:21:48.592Z",
+    "resultCount": 5
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "next-auth::nextauth v5 beta config and handler setup in next.js app router",
+    "objectKey": "e223b009c6ff6285cbd4372d",
+    "libraryName": "next-auth",
+    "normalizedLibraryName": "next-auth",
+    "query": "NextAuth v5 beta config and handler setup in Next.js App Router",
+    "createdAt": "2026-07-16T07:21:40.200Z",
+    "expiresAt": "2026-07-23T07:21:40.200Z",
+    "resultCount": 2
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "vite::vite react typescript minimal project package.json index.html src/main.tsx vite.config.ts",
+    "objectKey": "9f5bb6f9cef7d5768d325113",
+    "libraryName": "vite",
+    "normalizedLibraryName": "vite",
+    "query": "Vite React TypeScript minimal project package.json index.html src/main.tsx vite.config.ts",
+    "createdAt": "2026-07-16T06:13:44.460Z",
+    "expiresAt": "2026-07-23T06:13:44.460Z",
+    "resultCount": 5
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "astro::astro minimal project files package.json tsconfig src/pages/index.astro",
+    "objectKey": "76ea4e064edfc53e92cc0ef4",
+    "libraryName": "astro",
+    "normalizedLibraryName": "astro",
+    "query": "Astro minimal project files package.json tsconfig src/pages/index.astro",
+    "createdAt": "2026-07-16T06:13:31.029Z",
+    "expiresAt": "2026-07-23T06:13:31.029Z",
+    "resultCount": 5
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "next.js::next.js 16 next.config.ts turbopack.root option to set project root",
+    "objectKey": "ff51ecac6bce174c6401e9aa",
+    "libraryName": "next.js",
+    "normalizedLibraryName": "next.js",
+    "query": "Next.js 16 next.config.ts turbopack.root option to set project root",
+    "createdAt": "2026-07-16T06:08:27.028Z",
+    "expiresAt": "2026-07-23T06:08:27.028Z",
+    "resultCount": 5
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "github.com/rabbitmq/amqp091-go::github.com/rabbitmq/amqp091-go",
+    "objectKey": "4826ab44e2fadf7af231926f",
+    "libraryName": "github.com/rabbitmq/amqp091-go",
+    "normalizedLibraryName": "github.com/rabbitmq/amqp091-go",
+    "query": "github.com/rabbitmq/amqp091-go",
+    "createdAt": "2026-07-16T05:41:19.335Z",
+    "expiresAt": "2026-07-23T05:41:19.335Z",
+    "resultCount": 1
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "github.com/jackc/pgx::github.com/jackc/pgx",
+    "objectKey": "eae8d45d96cdc7186ec3e98e",
+    "libraryName": "github.com/jackc/pgx",
+    "normalizedLibraryName": "github.com/jackc/pgx",
+    "query": "github.com/jackc/pgx",
+    "createdAt": "2026-07-16T05:41:19.145Z",
+    "expiresAt": "2026-07-23T05:41:19.145Z",
+    "resultCount": 2
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "github.com/redis/go-redis::github.com/redis/go-redis",
+    "objectKey": "7f58b8e8c2f17e1539422584",
+    "libraryName": "github.com/redis/go-redis",
+    "normalizedLibraryName": "github.com/redis/go-redis",
+    "query": "github.com/redis/go-redis",
+    "createdAt": "2026-07-16T05:41:18.497Z",
+    "expiresAt": "2026-07-23T05:41:18.497Z",
+    "resultCount": 1
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "fireworks ai python openai compatible::fireworks ai openai compatible api base_url chat completions model names",
+    "objectKey": "527a3d541f09a687fc3e6fdb",
+    "libraryName": "fireworks ai python openai compatible",
+    "normalizedLibraryName": "fireworks ai python openai compatible",
+    "query": "Fireworks AI OpenAI compatible API base_url chat completions model names",
+    "createdAt": "2026-07-09T17:14:06.345Z",
+    "expiresAt": "2026-07-16T17:14:06.345Z",
+    "resultCount": 3
+  },
+  {
+    "kind": "resolve",
+    "cacheKey": "openai python::openai python client chat completions usage with custom base_url and api_key",
+    "objectKey": "8d681f89b8c727d4b4d3e9a2",
+    "libraryName": "openai python",
+    "normalizedLibraryName": "openai python",
+    "query": "OpenAI Python client chat completions usage with custom base_url and api_key",
+    "createdAt": "2026-07-09T17:13:50.562Z",
+    "expiresAt": "2026-07-16T17:13:50.562Z",
+    "resultCount": 1
+  }
+]

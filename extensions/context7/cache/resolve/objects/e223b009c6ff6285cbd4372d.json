@@ -1,0 +1,40 @@
+{
+  "kind": "resolve",
+  "cacheKey": "next-auth::nextauth v5 beta config and handler setup in next.js app router",
+  "objectKey": "e223b009c6ff6285cbd4372d",
+  "libraryName": "next-auth",
+  "normalizedLibraryName": "next-auth",
+  "query": "NextAuth v5 beta config and handler setup in Next.js App Router",
+  "createdAt": "2026-07-16T07:21:40.200Z",
+  "expiresAt": "2026-07-23T07:21:40.200Z",
+  "results": [
+    {
+      "id": "/nekonyx/next-auth-steam",
+      "title": "Next Auth Steam",
+      "description": "Steam authentication provider for NextAuth.js, enabling Steam login for your applications.",
+      "branch": "master",
+      "lastUpdateDate": "2026-06-03T15:01:31.882Z",
+      "state": "finalized",
+      "totalTokens": 19621,
+      "totalSnippets": 247,
+      "stars": 95,
+      "trustScore": 7.8,
+      "benchmarkScore": 59.4,
+      "versions": []
+    },
+    {
+      "id": "/websites/authjs_dev",
+      "title": "Auth.js",
+      "description": "Auth.js is a free and open-source authentication solution for web applications, offering flexible and secure authentication across various frameworks like Next.js, SvelteKit, and Express.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-08T18:13:32.219Z",
+      "state": "finalized",
+      "totalTokens": 402256,
+      "totalSnippets": 4274,
+      "stars": -1,
+      "trustScore": 9.5,
+      "benchmarkScore": 85.16,
+      "versions": []
+    }
+  ]
+}

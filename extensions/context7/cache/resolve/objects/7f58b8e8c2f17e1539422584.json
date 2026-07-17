@@ -1,0 +1,26 @@
+{
+  "kind": "resolve",
+  "cacheKey": "github.com/redis/go-redis::github.com/redis/go-redis",
+  "objectKey": "7f58b8e8c2f17e1539422584",
+  "libraryName": "github.com/redis/go-redis",
+  "normalizedLibraryName": "github.com/redis/go-redis",
+  "query": "github.com/redis/go-redis",
+  "createdAt": "2026-07-16T05:41:18.497Z",
+  "expiresAt": "2026-07-23T05:41:18.497Z",
+  "results": [
+    {
+      "id": "/redis/go-redis",
+      "title": "Go Redis",
+      "description": "go-redis is the official Redis client library for the Go programming language, offering a straightforward interface for interacting with Redis servers, including features like connection pooling, Pub/Sub, pipelines, transactions, and support for Redis Sentinel and Cluster.",
+      "branch": "master",
+      "lastUpdateDate": "2026-07-10T00:48:10.727Z",
+      "state": "finalized",
+      "totalTokens": 23172,
+      "totalSnippets": 323,
+      "stars": 20801,
+      "trustScore": 9,
+      "benchmarkScore": 76.79,
+      "versions": []
+    }
+  ]
+}

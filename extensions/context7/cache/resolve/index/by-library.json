@@ -1,0 +1,30 @@
+{
+  "next-auth": [
+    "d0b8835fa3bae7b6319eb207",
+    "e223b009c6ff6285cbd4372d"
+  ],
+  "vite": [
+    "9f5bb6f9cef7d5768d325113"
+  ],
+  "astro": [
+    "76ea4e064edfc53e92cc0ef4"
+  ],
+  "next.js": [
+    "ff51ecac6bce174c6401e9aa"
+  ],
+  "github.com/rabbitmq/amqp091-go": [
+    "4826ab44e2fadf7af231926f"
+  ],
+  "github.com/jackc/pgx": [
+    "eae8d45d96cdc7186ec3e98e"
+  ],
+  "github.com/redis/go-redis": [
+    "7f58b8e8c2f17e1539422584"
+  ],
+  "fireworks ai python openai compatible": [
+    "527a3d541f09a687fc3e6fdb"
+  ],
+  "openai python": [
+    "8d681f89b8c727d4b4d3e9a2"
+  ]
+}

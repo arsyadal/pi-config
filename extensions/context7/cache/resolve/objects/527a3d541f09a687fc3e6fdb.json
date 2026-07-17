@@ -1,0 +1,54 @@
+{
+  "kind": "resolve",
+  "cacheKey": "fireworks ai python openai compatible::fireworks ai openai compatible api base_url chat completions model names",
+  "objectKey": "527a3d541f09a687fc3e6fdb",
+  "libraryName": "fireworks ai python openai compatible",
+  "normalizedLibraryName": "fireworks ai python openai compatible",
+  "query": "Fireworks AI OpenAI compatible API base_url chat completions model names",
+  "createdAt": "2026-07-09T17:14:06.345Z",
+  "expiresAt": "2026-07-16T17:14:06.345Z",
+  "results": [
+    {
+      "id": "/websites/fireworks_ai",
+      "title": "Fireworks AI",
+      "description": "Fireworks AI is the fastest platform for building with open source AI models, offering serverless inference, GPU deployments, fine-tuning, and batch processing with best-in-class speed and cost.",
+      "branch": "main",
+      "lastUpdateDate": "2026-06-27T03:00:31.533Z",
+      "state": "finalized",
+      "totalTokens": 583912,
+      "totalSnippets": 5585,
+      "stars": -1,
+      "trustScore": 10,
+      "benchmarkScore": 82.79,
+      "versions": []
+    },
+    {
+      "id": "/llmstxt/fireworks_ai_llms_txt",
+      "title": "Fireworks AI",
+      "description": "Fireworks AI is the fastest platform for building with open-source AI models, offering production-ready inference and fine-tuning with best-in-class speed, cost, and quality.",
+      "branch": "_llmstxt_",
+      "lastUpdateDate": "2026-06-20T03:31:18.046Z",
+      "state": "finalized",
+      "totalTokens": 724038,
+      "totalSnippets": 5547,
+      "stars": -1,
+      "trustScore": 10,
+      "benchmarkScore": 50,
+      "versions": []
+    },
+    {
+      "id": "/llmstxt/fireworks_ai_llms-full_txt",
+      "title": "Fireworks AI (llmstxt)",
+      "description": "Fireworks AI provides tools for managing service accounts, setting up custom Single Sign-On (SSO) with OIDC or SAML, and managing users within your Fireworks account for secure and automated access.",
+      "branch": "_llmstxt_",
+      "lastUpdateDate": "2026-06-22T15:22:28.858Z",
+      "state": "finalized",
+      "totalTokens": 2631831,
+      "totalSnippets": 33151,
+      "stars": -1,
+      "trustScore": 10,
+      "benchmarkScore": 81.5,
+      "versions": []
+    }
+  ]
+}

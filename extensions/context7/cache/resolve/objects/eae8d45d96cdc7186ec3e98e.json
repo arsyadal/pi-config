@@ -1,0 +1,40 @@
+{
+  "kind": "resolve",
+  "cacheKey": "github.com/jackc/pgx::github.com/jackc/pgx",
+  "objectKey": "eae8d45d96cdc7186ec3e98e",
+  "libraryName": "github.com/jackc/pgx",
+  "normalizedLibraryName": "github.com/jackc/pgx",
+  "query": "github.com/jackc/pgx",
+  "createdAt": "2026-07-16T05:41:19.145Z",
+  "expiresAt": "2026-07-23T05:41:19.145Z",
+  "results": [
+    {
+      "id": "/websites/pkg_go_dev_github_com_jackc_pgx_v5",
+      "title": "pgx",
+      "description": "pgx is a pure Go driver and toolkit for PostgreSQL that provides high-performance access to PostgreSQL-specific features like LISTEN/NOTIFY, COPY protocol, and comprehensive type support.",
+      "branch": "main",
+      "lastUpdateDate": "2026-05-31T20:45:51.129Z",
+      "state": "finalized",
+      "totalTokens": 118677,
+      "totalSnippets": 1076,
+      "stars": -1,
+      "trustScore": 9.6,
+      "benchmarkScore": 74.03,
+      "versions": []
+    },
+    {
+      "id": "/jackc/pgx",
+      "title": "Pgx",
+      "description": "pgx is a pure Go driver and toolkit for PostgreSQL, offering a high-performance interface and supporting PostgreSQL-specific features, along with underlying packages for building related tools.",
+      "branch": "master",
+      "lastUpdateDate": "2026-07-08T12:57:37.045Z",
+      "state": "finalized",
+      "totalTokens": 62044,
+      "totalSnippets": 747,
+      "stars": 11704,
+      "trustScore": 9.3,
+      "benchmarkScore": 78.73,
+      "versions": []
+    }
+  ]
+}

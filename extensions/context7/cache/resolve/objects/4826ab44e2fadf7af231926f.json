@@ -1,0 +1,26 @@
+{
+  "kind": "resolve",
+  "cacheKey": "github.com/rabbitmq/amqp091-go::github.com/rabbitmq/amqp091-go",
+  "objectKey": "4826ab44e2fadf7af231926f",
+  "libraryName": "github.com/rabbitmq/amqp091-go",
+  "normalizedLibraryName": "github.com/rabbitmq/amqp091-go",
+  "query": "github.com/rabbitmq/amqp091-go",
+  "createdAt": "2026-07-16T05:41:19.335Z",
+  "expiresAt": "2026-07-23T05:41:19.335Z",
+  "results": [
+    {
+      "id": "/rabbitmq/amqp091-go",
+      "title": "Go RabbitMQ Client Library",
+      "description": "The Go RabbitMQ Client Library is a Go AMQP 0.9.1 client maintained by the RabbitMQ core team, providing a functional interface to interact with the AMQP 0.9.1 protocol, primarily targeted for use with RabbitMQ as a server.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-15T12:29:10.563Z",
+      "state": "finalized",
+      "totalTokens": 34622,
+      "totalSnippets": 437,
+      "stars": 1765,
+      "trustScore": 9.1,
+      "benchmarkScore": 73.52,
+      "versions": []
+    }
+  ]
+}

@@ -33,7 +33,9 @@ cd ~/Documents/pi-config
 Custom provider definitions live in `models.json`:
 - **9Router** - Local integration pointing to `http://localhost:20128/v1` featuring `Claude 4.7`, `Sonnet 5`, `Haiku 4.5`, and `GPT-5.5`.
 
-## Skills
+## Skills and Extensions
+
+### Skills
 
 | Skill | Description / When to Load |
 |---|---|
@@ -49,6 +51,12 @@ Custom provider definitions live in `models.json`:
 | `caveman-stats` | Token utilization statistics |
 | `find-skills` | Local skill search utility |
 | `frontend-design` | Production-grade UI generation assistant |
+
+### Extensions
+
+- `context7` - MCP integration for context retrieval
+- `superset-hooks.ts` - Local lifecycle hooks for customizing agent behaviors
+
 
 ## Installed Packages (Managed in `settings.json`)
 

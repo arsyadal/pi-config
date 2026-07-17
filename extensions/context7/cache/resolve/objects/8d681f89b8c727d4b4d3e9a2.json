@@ -1,0 +1,31 @@
+{
+  "kind": "resolve",
+  "cacheKey": "openai python::openai python client chat completions usage with custom base_url and api_key",
+  "objectKey": "8d681f89b8c727d4b4d3e9a2",
+  "libraryName": "openai python",
+  "normalizedLibraryName": "openai python",
+  "query": "OpenAI Python client chat completions usage with custom base_url and api_key",
+  "createdAt": "2026-07-09T17:13:50.562Z",
+  "expiresAt": "2026-07-16T17:13:50.562Z",
+  "results": [
+    {
+      "id": "/openai/openai-python",
+      "title": "OpenAI Python",
+      "description": "The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.8+ application, offering both synchronous and asynchronous clients.",
+      "branch": "main",
+      "lastUpdateDate": "2026-07-08T16:46:32.062Z",
+      "state": "finalized",
+      "totalTokens": 65302,
+      "totalSnippets": 598,
+      "stars": 26560,
+      "trustScore": 9.1,
+      "benchmarkScore": 79.11,
+      "versions": [
+        "v1.68.0",
+        "v1_105_0",
+        "v2.8.1",
+        "v2.11.0"
+      ]
+    }
+  ]
+}
