@@ -1,0 +1,27 @@
+{
+  "providers": {
+    "9router": {
+      "baseUrl": "http://localhost:20128/v1",
+      "api": "openai-completions",
+      "apiKey": "sk_9router",
+      "models": [
+        { "id": "cc/claude-opus-4-7", "name": "Claude Opus 4.7 (9Router)", "contextWindow": 200000 },
+        { "id": "cc/claude-sonnet-5", "name": "Claude Sonnet 5 (9Router)", "contextWindow": 200000 },
+        { "id": "cc/claude-haiku-4-5-20251001", "name": "Claude Haiku 4.5 (9Router)", "contextWindow": 200000 },
+        { "id": "ag/claude-sonnet-4-6", "name": "AG Claude Sonnet 4.6 (9Router)", "contextWindow": 200000 },
+        { "id": "ag/gemini-pro-agent", "name": "AG Gemini Pro (9Router)", "contextWindow": 200000 },
+        { "id": "cx/gpt-5.5", "name": "Codex GPT 5.5 (9Router)", "contextWindow": 200000 },
+        { "id": "cx/gpt-5.3-codex", "name": "Codex GPT 5.3 (9Router)", "contextWindow": 200000 }
+      ]
+    },
+    "anthropic": {
+      "baseUrl": "http://127.0.0.1:8787/v1"
+    },
+    "openai": {
+      "baseUrl": "http://127.0.0.1:8787/v1"
+    },
+    "openai-responses": {
+      "baseUrl": "http://127.0.0.1:8787/v1"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+auth.json
+sessions/
+usage-cache.json
+models-store.json
+bin/
+git/
+npm/
+.DS_Store
+*.local

@@ -1,0 +1,19 @@
+{
+  "lastChangelogVersion": "0.80.10",
+  "defaultProvider": "claude-bridge",
+  "defaultModel": "claude-fable-5",
+  "defaultThinkingLevel": "medium",
+  "packages": [
+    "npm:@dreki-gg/pi-context7",
+    "npm:pi-web-access",
+    "git:github.com/DietrichGebert/ponytail",
+    "npm:pi-claude-bridge",
+    "npm:@raquezha/antigravity",
+    "npm:@zaganjade/pi-usage",
+    "npm:@firstpick/pi-extension-git-footer-status",
+    "npm:@juanibiapina/pi-plan",
+    "https://github.com/obra/superpowers",
+    "https://github.com/mattpocock/skills"
+  ],
+  "theme": "dark"
+}
